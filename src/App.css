@@ -1,0 +1,49 @@
+.app {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  font-family: Inter, sans-serif;
+}
+
+main {
+  display: flex;
+  gap: 20px;
+}
+
+.left {
+  flex: 1;
+}
+
+.right {
+  width: 300px;
+}
+
+.card {
+  background: white;
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 3px #ddd;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 60px;
+}
+
+.task-card {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.meta {
+  font-size: 12px;
+  color: #666;
+}

@@ -1,0 +1,32 @@
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #2d2d2d;
+  color: white;
+  padding: 12px 20px;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.search-bar {
+  width: 45%;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.header-filler {
+  width: 80px;
+}
+
+@media (max-width: 800px) {
+  .search-bar {
+    width: 60%;
+  }
+}
